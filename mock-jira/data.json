@@ -1,0 +1,22 @@
+{
+  "issues": {
+    "DEVEX-1": {
+      "id": "DEVEX-1",
+      "key": "DEVEX-1",
+      "fields": {
+        "summary": "Demo issue DEVEX-1",
+        "status": { "name": "To Do" }
+      },
+      "comments": []
+    },
+    "DEVEX-2": {
+      "id": "DEVEX-2",
+      "key": "DEVEX-2",
+      "fields": {
+        "summary": "Demo issue DEVEX-2",
+        "status": { "name": "To Do" }
+      },
+      "comments": []
+    }
+  }
+}

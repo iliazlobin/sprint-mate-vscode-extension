@@ -1,0 +1,46 @@
+{
+  "name": "sprint-mate-vscode",
+  "displayName": "Sprint Mate (Jira POC)",
+  "version": "0.0.1",
+  "publisher": "rally",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "activationEvents": [
+    "onCommand:sprintMate.linkStoryBranch",
+    "onCommand:sprintMate.squashAndAmendWithStoryId",
+    "onCommand:sprintMate.runQualitySecurity"
+  ],
+  "main": "./dist/src/extension.js",
+  "scripts": {
+    "build": "tsc -p .",
+    "watch": "tsc -w -p .",
+    "prepublish": "npm run build",
+    "test": "jest --colors"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.11",
+    "typescript": "^5.2.2",
+    "vscode": "^1.1.37",
+    "jest": "^29.6.0",
+    "ts-jest": "^29.1.0",
+    "@types/jest": "^29.5.2",
+    "ts-node": "^10.9.1"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "sprintMate.linkStoryBranch",
+        "title": "Link Story ↔ Branch"
+      },
+      {
+        "command": "sprintMate.squashAndAmendWithStoryId",
+        "title": "Squash and amend with story id"
+      },
+      {
+        "command": "sprintMate.runQualitySecurity",
+        "title": "Run Quality & Security Check"
+      }
+    ]
+  }
+}

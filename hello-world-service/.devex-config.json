@@ -1,0 +1,34 @@
+{
+  "tracking": {
+    "provider": "jira",
+    "projectKey": "DEVEX",
+    "idPattern": "[A-Z]+-\\d+"
+  },
+  "jira": {
+    "baseUrl": "https://<your-site>.atlassian.net",
+    "email": "you@example.com",
+    "apiToken": "env:JIRA_TOKEN"
+  },
+  "quality": {
+    "minCoverage": 95,
+    "sonar": {
+      "host": "http://localhost:9000",
+      "projectKey": "hello-world-service",
+      "token": "env:SONAR_TOKEN"
+    }
+  },
+  "security": {
+    "semgrep": {
+      "report": "semgrep.json",
+      "failOnHigh": true
+    },
+    "trivy": {
+      "report": "trivy.json",
+      "failOnCritical": true
+    }
+  },
+  "linkedBranch": {
+    "branch": "master",
+    "id": "DEVEX-11"
+  }
+}
